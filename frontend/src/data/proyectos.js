@@ -3,7 +3,8 @@
 export const CATEGORIAS = [
     { id: 'desarrollo', texto: 'Desarrollo web' },
     { id: 'ux', texto: 'UX/UI' },
-    { id: 'editorial', texto: 'Diseño editorial' }
+    { id: 'editorial', texto: 'Diseño editorial' },
+    { id: 'branding', texto: 'Branding' }
 ]
 
 /* Proyectos que se muestran en el slider */
@@ -53,5 +54,21 @@ export const PROYECTOS = [
         imagen: '/assets/ag-portada.webp',
         imagenEntera: true,
         descripcion: 'Producción gráfica: agenda A5 que dedica cada mes a una vanguardia artística, del Impresionismo al Pop Art, con una ilustración propia y una breve introducción. Diseñada y preparada para imprenta con Wire-O, foil dorado, golpe seco y marcapáginas desprendibles.'
+    },
+    {
+        id: 'goodbeer',
+        titulo: 'Good Beer',
+        categoria: 'branding',
+        imagen: '/assets/gb-portada.webp',
+        imagenEntera: true,
+        descripcion: 'Branding: identidad visual y materiales de bar para una cerveza artesanal de limón pensada para el verano. Diseñé el logotipo y las piezas de la campaña (etiqueta, posavasos, servilleta y toallita refrescante), adaptando ilustraciones de recursos a una identidad propia.'
+    },
+    {
+        id: 'ladespensa',
+        titulo: 'La Despensa',
+        categoria: 'branding',
+        imagen: '/assets/ld-portada.webp',
+        imagenEntera: true,
+        descripcion: 'Branding: logotipo, etiquetado y una caja de regalo para la mermelada de frutos rojos de La Despensa, una marca ficticia de mermeladas tradicionales. Una imagen sencilla y actual que conserva el carácter de las conservas de siempre.'
     }
 ]

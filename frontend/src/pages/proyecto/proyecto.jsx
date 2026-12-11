@@ -465,6 +465,20 @@ const Calendario = () => (
     </svg>
 )
 
+/* Botella de Good Beer, con el hueco de la etiqueta */
+const Cerveza = () => (
+    <svg viewBox="0 0 64 64" className="Recorrido-huellaSvg" aria-hidden="true">
+        <path fillRule="evenodd" d="M27 4h10v12c0 3 6 6 6 12v30c0 2-1 3-3 3H24c-2 0-3-1-3-3V28c0-6 6-9 6-12zM24 32h16v14H24z" />
+    </svg>
+)
+
+/* Tarro de mermelada de La Despensa, con la tapa y el hueco de la etiqueta */
+const Tarro = () => (
+    <svg viewBox="0 0 64 64" className="Recorrido-huellaSvg" aria-hidden="true">
+        <path fillRule="evenodd" d="M18 5h28v9H18zM16 17h32c2 0 4 2 4 4v33c0 3-2 5-5 5H17c-3 0-5-2-5-5V21c0-2 2-4 4-4zM18 30h28v16H18z" />
+    </svg>
+)
+
 /* Elegimos el icono de los puntos del carrusel según el proyecto */
 const ICONOS = {
     huella: Huella,
@@ -472,7 +486,9 @@ const ICONOS = {
     diente: Diente,
     silla: Silla,
     libro: Libro,
-    calendario: Calendario
+    calendario: Calendario,
+    cerveza: Cerveza,
+    tarro: Tarro
 }
 
 /* Miniatura del diagrama de flujo que se abre ampliada en el visor */

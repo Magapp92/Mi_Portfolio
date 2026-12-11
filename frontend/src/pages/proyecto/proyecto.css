@@ -45,6 +45,18 @@
     --color-texto-recuadro: var(--color-texto-principal);
 }
 
+/* Good Beer usa el verde de su logotipo con texto claro */
+.Proyecto--cerveza{
+    --color-recuadro: var(--color-verde-goodbeer);
+    --color-texto-recuadro: var(--color-texto-principal);
+}
+
+/* La Despensa usa el teja de su logotipo con texto claro */
+.Proyecto--tarro{
+    --color-recuadro: var(--color-teja-ladespensa);
+    --color-texto-recuadro: var(--color-texto-principal);
+}
+
 /* PortalDental usa el azul de la marca con texto blanco, que es el que llega al contraste mínimo */
 .Proyecto--diente{
     --color-recuadro: var(--color-azul-portaldental);
@@ -389,7 +401,11 @@ y derecha abajo. Las pisadas quedan marcadas y las que faltan casi no se ven */
 .Recorrido-huella--libro,
 .Recorrido-huella--libro.Recorrido-huella--derecha,
 .Recorrido-huella--calendario,
-.Recorrido-huella--calendario.Recorrido-huella--derecha{
+.Recorrido-huella--calendario.Recorrido-huella--derecha,
+.Recorrido-huella--cerveza,
+.Recorrido-huella--cerveza.Recorrido-huella--derecha,
+.Recorrido-huella--tarro,
+.Recorrido-huella--tarro.Recorrido-huella--derecha{
     width: 1.9rem;
     height: 1.9rem;
     transform: none;
@@ -1163,7 +1179,11 @@ y las flechas bajan a los lados del rastro de huellas */
     .Recorrido-huella--libro,
     .Recorrido-huella--libro.Recorrido-huella--derecha,
     .Recorrido-huella--calendario,
-    .Recorrido-huella--calendario.Recorrido-huella--derecha{
+    .Recorrido-huella--calendario.Recorrido-huella--derecha,
+    .Recorrido-huella--cerveza,
+    .Recorrido-huella--cerveza.Recorrido-huella--derecha,
+    .Recorrido-huella--tarro,
+    .Recorrido-huella--tarro.Recorrido-huella--derecha{
         width: 1.4rem;
         height: 1.4rem;
     }

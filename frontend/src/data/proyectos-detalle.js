@@ -517,5 +517,160 @@ export const PROYECTOS_DETALLE = {
             nota: 'Proyecto editorial: agenda multifuncional para 2026, diseñada y preparada para imprenta.'
         },
         conclusion: 'La Agenda 2026 me enseñó a diseñar pensando en la producción: elegir papeles, acabados y encuadernación según el uso, y preparar el archivo para imprenta sin perder una identidad propia. El resultado es una agenda equilibrada entre funcionalidad y expresión gráfica, pensada para el día a día.'
+    },
+
+    goodbeer: {
+        titulo: 'Good Beer',
+        subtitulo: 'Una cerveza que sabe a verano, de la botella a la servilleta',
+        icono: 'cerveza',
+        intro: 'Good Beer es una campaña gráfica creada a partir de un brief: dos jóvenes emprendedores lanzan una cerveza artesanal con limón, ideal para el verano y para acompañar unas sardinas. El reto era darla a conocer en los bares. Por eso diseñé la identidad de la marca y todas las piezas que el cliente tiene en la mano mientras se toma una caña.',
+        resumen: {
+            rol: 'Identidad visual, dirección de arte y diseño de piezas',
+            tipo: 'Individual',
+            contexto: 'Proyecto académico a partir de un brief de clase · Marca ficticia',
+            resultado: 'Moodboard, logotipo, etiqueta y tres piezas de bar presentadas en mockups'
+        },
+        portada: { imagen: '/assets/gb-portada.webp', etiqueta: 'Mockup de la botella de Good Beer con su etiqueta', natural: true },
+        tecnologias: ['Illustrator', 'Photoshop', 'InDesign', 'Branding', 'Dirección de arte', 'Packaging', 'Mockups'],
+        enlaces: [],
+        idea: 'El brief pedía una campaña fresca, joven, vibrante y amigable, con un estilo moderno, veraniego y con un toque artesanal. Estaba dirigida a un público de 21 a 35 años que disfruta de las tapas en los bares. Resumí el concepto en el moodboard: veraniega, fresca y divertida; te invita a disfrutar de los pequeños placeres y a reunirte con los tuyos. La marca se apoya en dos ideas:',
+        perfiles: [
+            { id: 'refrescante', titulo: 'Refrescante', texto: 'Colores cítricos y del mar, del amarillo limón al azul profundo, y un logotipo en el que el sol es una rodaja de limón. La marca transmite verano antes de leer una sola palabra.' },
+            { id: 'humor', titulo: 'Con humor', texto: 'Un limón con gafas de sol que surfea las olas subido a una sardina. Partí de ilustraciones de recursos de Freepik y las adapté y combiné para crear esta escena. En una sola imagen une los dos protagonistas del brief, la cerveza de limón y su maridaje con sardinas, y le da a la marca un tono cercano y divertido.' }
+        ],
+        recorrido: { titulo: 'Recorrido por las piezas', pasos: [
+            { id: 'logotipo', titulo: 'Logotipo', texto: 'Un sol cuyo centro es una rodaja de limón, detrás de un logotipo en verde escrito en Homenaje, una sans serif condensada. El verde recuerda a la lima y a las etiquetas de cerveza tradicionales. El sol y el limón cuentan, en un solo símbolo, de qué va la marca.', imagen: '/assets/gb-mockup-logotipo.webp', etiqueta: 'Logotipo de Good Beer junto a la botella' },
+            { id: 'etiqueta', titulo: 'Etiqueta', texto: 'Un degradado que va del amarillo limón al azul del mar, como un día de playa. En el centro, el limón surfero sobre su sardina. A un lado, el maridaje: «Cerveza artesanal con limón, fresca y ligera, hecha para el verano. Sírvela muy fría y acompáñala de unas sardinas a la brasa: la combinación perfecta». Al otro, la graduación y los ingredientes.', imagen: '/assets/gb-etiqueta.webp', etiqueta: 'Etiqueta de Good Beer desplegada' },
+            { id: 'posavasos', titulo: 'Posavasos', texto: 'Una serie de tres diseños para que cada mesa tenga uno distinto: la playa, el fondo marino con rodajas de limón y el logotipo sobre un patrón de limones y espigas de cebada. Sus mensajes, como «Siempre con unas ricas sardinas…» o «Playa, una Good Beer y sardinas… ¡Vive el verano!», refuerzan el maridaje mientras se bebe.', imagen: '/assets/gb-mockup-posavasos.webp', etiqueta: 'Mockup de los tres posavasos' },
+            { id: 'servilleta', titulo: 'Servilleta', texto: 'Tres sardinas ilustradas dentro de un sol y el mensaje «Acompaña tu Good Beer con unas buenas sardinitas», escrito para que se lea al abrirla.', imagen: '/assets/gb-mockup-servilleta.webp', etiqueta: 'Mockup de la servilleta' },
+            { id: 'toallita', titulo: 'Toallita refrescante', texto: 'Una lata de sardinas rodeada de rodajas de limón y un guiño con humor: «Mmm sardinas… pero mantén tus manos limpias». Una pieza pequeña y funcional que también hace marca.', imagen: '/assets/gb-mockup-toallita.webp', etiqueta: 'Mockup del sobre de la toallita refrescante' }
+        ] },
+        funcionalidades: [
+            { id: 'escena', titulo: 'Una escena con historia', texto: 'El limón surfero une la cerveza de limón y las sardinas en una sola imagen que se recuerda.' },
+            { id: 'sistema', titulo: 'Un sistema, no una etiqueta', texto: 'El logo, la paleta y las ilustraciones se adaptan a cinco soportes distintos sin perder la coherencia.' },
+            { id: 'bar', titulo: 'Pensada para el bar', texto: 'Cada pieza está donde está el cliente: en la mesa, bajo el vaso o junto a la tapa.' }
+        ],
+        construccionTitulo: 'Cómo lo diseñé',
+        construccion: [
+            { id: 'brief', titulo: 'Brief', texto: 'Análisis del cliente, el público, el tono y las piezas obligatorias de la campaña.' },
+            { id: 'moodboard', titulo: 'Moodboard', texto: 'Concepto, colores y tipografía, junto con las referencias visuales: sardinas en lata, limones, una cerveza junto a la piscina, arena, sombrillas y soles.' },
+            { id: 'identidad', titulo: 'Identidad', texto: 'Logotipo, tipografía y paleta a partir de los colores cítricos y frescos que proponía el brief.' },
+            { id: 'piezas', titulo: 'Piezas y mockups', texto: 'Selección y adaptación de ilustraciones vectoriales en Illustrator, composición de cada formato y montajes en Photoshop para ver cada pieza como un objeto real.' }
+        ],
+        flujos: {
+            titulo: 'Proceso de diseño',
+            texto: 'Del moodboard a los artes finales: concepto, color y tipografía aplicados a cada pieza. Pulsa una imagen para verla a tamaño completo.',
+            anchos: true,
+            diagramas: [
+                { id: 'moodboard', titulo: 'Moodboard', imagen: '/assets/gb-moodboard.webp' },
+                { id: 'artes', titulo: 'Artes finales', imagen: '/assets/gb-artes-finales.webp' }
+            ]
+        },
+        diseno: 'Una paleta que mezcla los tonos cítricos del limón con los azules del mar, y un verde oscuro para el logotipo y los textos que da contraste sobre los fondos claros.',
+        colores: [
+            { id: 'verde', nombre: 'Verde Good Beer', hex: '#016634' },
+            { id: 'amarillo', nombre: 'Amarillo limón', hex: '#F9E700' },
+            { id: 'naranja', nombre: 'Naranja sol', hex: '#F9B233' },
+            { id: 'cielo', nombre: 'Azul cielo', hex: '#4FB2DF' },
+            { id: 'mar', nombre: 'Azul mar', hex: '#1E538D' },
+            { id: 'tinta', nombre: 'Azul tinta (contornos)', hex: '#323366' }
+        ],
+        tipografias: 'Homenaje para el logotipo y los mensajes: una sans serif condensada, cercana y fácil de leer en piezas pequeñas. Bebas Neue para el rótulo de la lata de la toallita.',
+        logo: { imagen: '/assets/gb-logo.webp', etiqueta: 'Logotipo de Good Beer' },
+        reto: {
+            titulo: 'Materiales propuestos',
+            texto: 'El proyecto se presentó en mockups.',
+            intro: 'Esta es la producción que propongo para llevarlo a un bar real:',
+            ficha: [
+                { id: 'etiqueta', elemento: 'Etiqueta', decision: 'Etiqueta adhesiva de film de polipropileno blanco o de papel resistente al agua', motivo: 'Aguanta la condensación de la botella fría y la cubitera con hielo.' },
+                { id: 'posavasos', elemento: 'Posavasos', decision: 'Cartón absorbente específico para posavasos, redondo, impreso en cuatricromía', motivo: 'Absorbe las gotas del vaso y se puede producir en serie con varios diseños.' },
+                { id: 'servilleta', elemento: 'Servilleta', decision: 'Papel tisú de 2 capas, 33 × 33 cm, plegada en 4 e impresa a 2–3 tintas', motivo: 'Es el formato habitual en hostelería, y el coste depende del número de tintas.' },
+                { id: 'toallita', elemento: 'Toallita', decision: 'Sobre monodosis de unos 7 × 12 cm de papel kraft, aluminio y polietileno, con toallita de celulosa y esencia de limón', motivo: 'El aluminio mantiene la toallita húmeda y el kraft refuerza el toque artesanal.' }
+            ],
+            metricas: [
+                { id: 'soportes', valor: '5', texto: 'Soportes de la marca' },
+                { id: 'posavasos', valor: '3', texto: 'Diseños de posavasos' }
+            ],
+            nota: 'Proyecto académico a partir de un brief de clase. Ilustraciones de limones, sardinas, sol, sombrilla, pelota de playa y espigas basadas en recursos de Freepik (Vectorpocket, pch.vector y Freepik), adaptadas para la marca. Fuentes de los materiales: García de Pou, Karme, Vistaprint y Fedrigoni.'
+        },
+        conclusion: 'Good Beer me enseñó a trabajar a partir de un brief con requisitos concretos y a convertirlos en un concepto propio. Y, sobre todo, a construir un sistema visual que funcione igual de bien en una botella que en una servilleta.'
+    },
+
+    ladespensa: {
+        titulo: 'La Despensa',
+        subtitulo: 'Una mermelada de siempre, con una imagen sencilla y actual',
+        icono: 'tarro',
+        intro: 'La Despensa es una marca ficticia de mermeladas tradicionales, desde 1884, que creé para un ejercicio de packaging en tres partes: diseñar el logotipo sobre una retícula, con su estudio de color corporativo; crear el etiquetado frontal y trasero con al menos un acabado especial, y diseñar un packaging secundario para transportar el producto, con su troquel y su montaje en 3D. Mi objetivo fue que transmitiera tradición sin parecer anticuada: una marca sencilla y actual, sin excesos en el diseño ni en la tipografía.',
+        resumen: {
+            rol: 'Logotipo, etiquetado y packaging',
+            tipo: 'Individual',
+            contexto: 'Proyecto académico · Marca ficticia',
+            resultado: 'Logotipo sobre retícula, cuatro etiquetas y caja para tres tarros, con artes finales'
+        },
+        portada: { imagen: '/assets/ld-portada.webp', etiqueta: 'Mockup de la caja de La Despensa con tres tarros', natural: true },
+        tecnologias: ['Illustrator', 'Photoshop', 'Identidad', 'Packaging', 'Etiquetado', 'Troquel', 'Preimpresión', 'Mockups'],
+        enlaces: [],
+        idea: 'Una mermelada tradicional se elige por confianza: tiene que parecer hecha como siempre. Quería que La Despensa lo transmitiera sin caer en el exceso decorativo que suele acompañar a estos productos. La marca se apoya en dos ideas:',
+        perfiles: [
+            { id: 'tradicion', titulo: 'Tradición', texto: 'Una serif clásica, el «Desde 1884» y una paleta crema y teja que recuerda al papel antiguo y a la fruta cocinada. El nombre evoca la despensa de casa, el lugar donde se guardan las conservas.' },
+            { id: 'sencillez', titulo: 'Sencillez', texto: 'Pocos elementos, una sola familia tipográfica y una jerarquía clara. Dos esquinas a modo de marco sustituyen a la decoración y dejan respirar el nombre.' }
+        ],
+        recorrido: { titulo: 'Recorrido por las piezas', pasos: [
+            { id: 'logotipo', titulo: 'Logotipo', texto: 'Diseñado sobre una retícula a partir de un módulo, para que proporciones y espacios sean coherentes. El nombre está en una serif clásica, con detalles propios en la D y la N, enmarcado por dos esquinas, y el «Desde 1884» va entre dos líneas. Funciona en positivo, en teja sobre crema, y en negativo, en blanco sobre negro.', imagen: '/assets/ld-logo-negativo.webp', etiqueta: 'Logotipo de La Despensa en negativo' },
+            { id: 'frontal', titulo: 'Etiqueta frontal', texto: 'Una forma troquelada con un arco superior que recuerda a las etiquetas de conserva de siempre. Lleva el sabor, el logotipo y «La mermelada» sobre una banda teja. Como acabado especial, un barniz UVI selectivo da brillo y tacto a los elementos principales.', imagen: '/assets/ld-mockup-etiquetas.webp', etiqueta: 'Mockup de los tarros con la etiqueta frontal y la trasera' },
+            { id: 'trasera', titulo: 'Etiqueta trasera', texto: 'Ingredientes, información nutricional, lote, código de barras y símbolo de reciclaje, ordenados con la misma tipografía para que la información obligatoria sea fácil de leer. La imagen muestra el arte final listo para imprenta: la línea roja marca el sangrado, el margen extra de fondo que evita filos blancos al cortar, y la azul el troquel, la forma exacta por la que se cortará la etiqueta.', imagen: '/assets/ld-etiqueta-trasera.webp', etiqueta: 'Arte final de la etiqueta trasera, con el sangrado en rojo y el troquel en azul' },
+            { id: 'tapa', titulo: 'Tapa y precinto', texto: 'Una etiqueta circular en la tapa repite el logotipo, para que la marca se vea también desde arriba. Una tira de papel sella el tarro: se rompe al abrirlo y garantiza que nadie lo ha abierto antes. Las dos piezas se ven tal y como van a imprenta: en rojo, el sangrado que prolonga el fondo para que el corte quede limpio, y en azul, el troquel que define su silueta.', imagen: '/assets/ld-tapa-precinto.webp', etiqueta: 'Arte final de la etiqueta de la tapa y del precinto, con el sangrado en rojo y el troquel en azul' },
+            { id: 'caja', titulo: 'Caja para tres tarros', texto: 'Una caja negra en la que los tarros encajan por arriba en tres huecos circulares, con lengüetas que los sujetan y dejan las tapas a la vista. Lleva ilustraciones lineales en blanco de fresas, moras, grosellas y frambuesas, y textos sobre el producto y su conservación. Es un formato de regalo, como los que se venden en los supermercados, y también sirve para tarros pequeños con los que probar distintos sabores.', imagen: '/assets/ld-mockup-caja.webp', etiqueta: 'Mockup de la caja para tres tarros' }
+        ] },
+        funcionalidades: [
+            { id: 'clasica', titulo: 'Clásica, pero actual', texto: 'Transmite tradición con un diseño limpio y legible.' },
+            { id: 'regalo', titulo: 'Un regalo listo para el lineal', texto: 'La caja convierte tres tarros en un producto de regalo o en un surtido para probar sabores.' },
+            { id: 'producir', titulo: 'Pensada para producir', texto: 'Artes finales con troquel, líneas de plegado y el barniz UVI en su propia capa, listos para la imprenta.' }
+        ],
+        construccionTitulo: 'Cómo lo diseñé',
+        construccion: [
+            { id: 'referentes', titulo: 'Referentes', texto: 'Estudio del packaging de las mermeladas tradicionales del lineal: qué transmite confianza y qué sobra en diseño y tipografía.' },
+            { id: 'logotipo', titulo: 'Logotipo', texto: 'Diseño sobre retícula y estudio de color corporativo en positivo y negativo.' },
+            { id: 'etiquetado', titulo: 'Etiquetado', texto: 'Etiqueta frontal, trasera, de tapa y precinto, con el barniz UVI definido como tinta plana en una capa separada.' },
+            { id: 'packaging', titulo: 'Packaging y mockups', texto: 'Troquel de la caja con líneas de corte y plegado, artes finales y montajes en Photoshop para ver el resultado en 3D.' }
+        ],
+        flujos: {
+            titulo: 'Proceso de diseño',
+            texto: 'Artes finales preparados para imprenta, con troquel, marcas de corte y barniz UVI. Pulsa una imagen para verla a tamaño completo.',
+            anchos: true,
+            diagramas: [
+                { id: 'logotipo', titulo: 'Logotipo en positivo y negativo', imagen: '/assets/ld-logo-positivo-negativo.webp' },
+                { id: 'etiquetas', titulo: 'Hoja de etiquetas', imagen: '/assets/ld-etiquetas-aaff.webp' },
+                { id: 'troquel', titulo: 'Troquel de la caja', imagen: '/assets/ld-caja-troquel.webp' }
+            ]
+        },
+        diseno: 'Una paleta corta y cálida: crema para el fondo de las etiquetas, teja para el logotipo y los textos, y negro para la caja, que hace destacar las ilustraciones en blanco.',
+        colores: [
+            { id: 'crema', nombre: 'Crema', hex: '#DED0B6' },
+            { id: 'teja', nombre: 'Teja', hex: '#8C3521' },
+            { id: 'negro', nombre: 'Negro', hex: '#171717' },
+            { id: 'blanco', nombre: 'Blanco', hex: '#FFFFFF' }
+        ],
+        logo: { imagen: '/assets/ld-logo.webp', etiqueta: 'Logotipo de La Despensa en positivo' },
+        reto: {
+            titulo: 'Producción para imprenta',
+            texto: 'Los artes finales están preparados para imprenta.',
+            intro: 'Los materiales son una propuesta basada en referencias del sector:',
+            ficha: [
+                { id: 'tarro', elemento: 'Tarro', decision: 'Vidrio de 280 g', motivo: 'Un formato habitual en las mermeladas del lineal.' },
+                { id: 'etiquetas', elemento: 'Etiquetas', decision: 'Papel adhesivo estucado, o verjurado para reforzar el aire artesanal', motivo: 'Buena reproducción del color y del detalle de la tipografía.' },
+                { id: 'acabado', elemento: 'Acabado especial', decision: 'Barniz UVI selectivo, como tinta plana y en su propia capa del archivo', motivo: 'Da brillo y tacto a los elementos principales sin recargar la etiqueta.' },
+                { id: 'forma', elemento: 'Forma', decision: 'Etiqueta frontal troquelada con su línea de corte', motivo: 'La silueta de etiqueta de conserva forma parte de la identidad.' },
+                { id: 'caja', elemento: 'Caja', decision: 'Cartoncillo de alto gramaje o microcanal', motivo: 'Tiene que soportar el peso de tres tarros de vidrio.' },
+                { id: 'impresion', elemento: 'Impresión', decision: 'Cuatricromía (CMYK)', motivo: 'Fondo negro e ilustraciones en blanco con buen contraste.' },
+                { id: 'troquel', elemento: 'Troquel', decision: 'Líneas de corte y de plegado en capas separadas', motivo: 'Para que la imprenta pueda fabricar y montar la caja.' }
+            ],
+            metricas: [
+                { id: 'tarro', valor: '280 g', texto: 'Tarro de vidrio' },
+                { id: 'caja', valor: '3', texto: 'Tarros por caja' }
+            ],
+            nota: 'Proyecto académico. La Despensa es una marca ficticia creada para este ejercicio.'
+        },
+        conclusion: 'La Despensa me enseñó a construir una marca completa alrededor de un producto: del logotipo sobre retícula al envase que lo transporta. Y a preparar artes finales completos, con troquel, acabados especiales y capas de producción.'
     }
 }

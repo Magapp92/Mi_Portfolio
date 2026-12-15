@@ -30,7 +30,7 @@ export const SobreMi = () => {
                             <h2 className="SobreMi-h2">Un poco de mí</h2>
                             <p className="SobreMi-p">
                                 Mi camino no ha sido lineal. Empecé en el ámbito sanitario: estudié Óptica y Optometría y después me formé como Higienista Dental, profesión en la que trabajé varios años en la sanidad privada.
-                                Con el tiempo eché en falta algo esencial para mí: espacio para crear, imaginar e innovar. Por eso di un giro de 180º hacia la tecnología y me formé en Diseño Gráfico y Desarrollo Web.
+                                Con el tiempo eché en falta algo esencial para mí: espacio para crear, imaginar e innovar. Por eso di un giro de 180º hacia el diseño y me formé en Diseño Gráfico y Desarrollo Web.
                             </p>
                             <h2 className="SobreMi-h2">Lo que me aporta la sanidad</h2>
                             <p className="SobreMi-p">
@@ -52,10 +52,10 @@ export const SobreMi = () => {
                 <section className="SobreMi-bottom">
                     <h2 className="SobreMi-h2">Cambiando el rumbo</h2>
                     <p className="SobreMi-p">
-                        Hoy me dedico al desarrollo web y al diseño. He trabajado con pequeños negocios creando páginas web, logotipos y contenido multimedia, y en mi tiempo libre rediseño webs que me llaman la atención para seguir aprendiendo.
+                        Hoy me dedico al diseño gráfico y UX/UI: identidad visual, diseño editorial, packaging y preimpresión con Illustrator, Photoshop e InDesign, e investigación con usuarios, wireframes y prototipos en Figma. También diseño y desarrollo webs: he trabajado con pequeños negocios creando sus páginas web, logotipos y contenido multimedia, y llevo mis propios diseños a código, como este portfolio o PawCare, una aplicación Full Stack completa. En mi tiempo libre rediseño webs que me llaman la atención para seguir aprendiendo.
                     </p>
                     <p className="SobreMi-p">
-                        Para dar el salto al desarrollo completo me he formado en desarrollo web Full Stack en <a href="https://cei.es/" target="_blank" rel="noopener noreferrer" className="SobreMi-link">CEI</a>: React, Next.js y TypeScript en el front, APIs REST con Node.js y Express, y bases de datos con MongoDB y Prisma.
+                        Lo que me diferencia es que, además de diseñar, sé construir lo que diseño. Me he formado en desarrollo web Full Stack en <a href="https://cei.es/" target="_blank" rel="noopener noreferrer" className="SobreMi-link">CEI</a>: React, Next.js y TypeScript en el front, APIs REST con Node.js y Express, y bases de datos con MongoDB y Prisma. Entiendo cómo se programa una interfaz, así que diseño pensando en cómo se va a desarrollar, y quiero seguir creciendo también como programadora.
                         Elegí CEI por su trayectoria de más de 30 años formando en diseño y nuevas tecnologías, por ser centro oficial de formación de empresas como Adobe, Microsoft o AWS y por las opiniones de sus exalumnos, que destacan la calidad del profesorado y una formación intensa y muy completa.
                     </p>
                     <p className="SobreMi-p">

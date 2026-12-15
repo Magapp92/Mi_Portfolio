@@ -15,7 +15,7 @@ export const TRAYECTORIA = [
     {
         id: 'diseno',
         fechas: '2024 – 2026',
-        titulo: 'Desarrollo front-end, diseño gráfico y UX/UI',
+        titulo: 'Diseño gráfico, UX/UI y desarrollo front-end',
         texto: 'Título Superior en Diseño Gráfico y Desarrollo Web en CEI (900 h), compaginado con un trabajo a jornada completa.'
     },
     {

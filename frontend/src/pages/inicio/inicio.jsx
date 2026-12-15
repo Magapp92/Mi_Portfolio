@@ -50,7 +50,7 @@ const Presentacion = () => {
         <div className="Inicio-presentacion">
             {/* Quién soy y mi disponibilidad van juntos en una tarjeta de cristal */}
             <div className="Inicio-tarjeta">
-                <p className="Inicio-rol">Magaly Puente · Desarrolladora Full Stack y diseñadora UX/UI</p>
+                <p className="Inicio-rol">Magaly Puente · Diseñadora gráfica y UX/UI · Desarrolladora web Full Stack</p>
                 <div className="Inicio-disponible">
                     <p className="Inicio-estado">
                         <span className="Inicio-punto" aria-hidden="true"></span>

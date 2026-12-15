@@ -68,7 +68,7 @@ export const Header = () => {
                     y pase por detrás del ordenador */}
                     <div className="Header-logoCompleto">
                         <img src="/assets/logo-texto.svg" alt="" className="Header-imgTexto" />
-                        <img src="/assets/logo-interior.svg" alt="logo de Magaly Puente, diseñadora y desarrolladora web" className="Header-imgInterior" />
+                        <img src="/assets/logo-interior.svg" alt="logo de Magaly Puente, diseñadora gráfica y UX/UI y desarrolladora web" className="Header-imgInterior" />
                     </div>
                 </Link>
                 <h1 className="Header-h1">

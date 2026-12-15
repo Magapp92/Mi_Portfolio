@@ -74,21 +74,21 @@
 
 /* Cada especialidad tarda un poco más en aparecer que la anterior */
 .Inicio-h2--front{
-    animation: appear 4s;
+    animation: appear 6s;
 }
 
 .Inicio-h2--fullstack{
-    animation: appear 5s;
+    animation: appear 7s;
 }
 
 .Inicio-h2--diseno{
-    animation: appear 6s;
+    animation: appear 4s;
 }
 
 .Inicio-h2--ux{
     text-transform: uppercase;
 
-    animation: appear 7s;
+    animation: appear 5s;
 }
 
 .Inicio-h3{

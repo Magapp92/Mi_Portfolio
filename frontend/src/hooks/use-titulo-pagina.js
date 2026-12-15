@@ -4,7 +4,7 @@ import { RUTAS } from '@const/rutas.js'
 import { PROYECTOS_DETALLE } from '@data/proyectos-detalle.js'
 
 const NOMBRE = 'Magaly Puente'
-const TITULO_INICIO = `${NOMBRE} · Desarrolladora Full Stack y diseñadora UX/UI`
+const TITULO_INICIO = `${NOMBRE} · Diseñadora gráfica y UX/UI · Desarrolladora web Full Stack`
 
 const TITULOS = {
     [RUTAS.INICIO]: TITULO_INICIO,
